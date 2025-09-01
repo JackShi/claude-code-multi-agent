@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/Users/jack/Documents/ai_dev/Claude/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
